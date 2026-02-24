@@ -1,0 +1,46 @@
+Logistic Regression Best Parameters:
+  logistic__solver: 'lbfgs'
+  logistic__penalty: None
+  logistic__class_weight: 'balanced'
+  logistic__C: 10000
+
+Random Forest Best Parameters:
+  n_estimators: 500
+  min_samples_split: 10
+  min_samples_leaf: 5
+  max_features: None
+  max_depth: None
+  criterion: 'entropy'
+  class_weight: 'balanced'
+  ccp_alpha: 0.0
+  bootstrap: True
+
+KNN Best Parameters:
+  knn__weights: 'uniform'
+  knn__p: 3
+  knn__n_neighbors: 13
+  knn__metric: 'minkowski'
+  knn__leaf_size: 20
+  knn__algorithm: 'ball_tree'
+
+Decision Tree Best Parameters:
+  splitter: 'best'
+  min_weight_fraction_leaf: 0.01
+  min_samples_split: 25
+  min_samples_leaf: 8
+  min_impurity_decrease: 0
+  max_leaf_nodes: 50
+  max_features: 'log2'
+  max_depth: 30
+  criterion: 'entropy'
+  class_weight: 'balanced'
+  ccp_alpha: 0.0
+
+SVM Best Parameters:
+  svc__shrinking: False
+  svc__probability: False
+  svc__kernel: 'rbf'
+  svc__gamma: 'scale'
+  svc__class_weight: 'balanced'
+  svc__C: 100
+
